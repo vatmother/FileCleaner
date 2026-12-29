@@ -1,0 +1,16 @@
+# ビルドしたもの
+/dist/
+/_build/
+*.exe
+*.spec
+
+# 一時ファイル
+__pycache__/
+*.pyc
+*.tmp
+*.log
+
+# OS・同期ソフト
+desktop.ini
+Thumbs.db
+.dropbox*
